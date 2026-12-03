@@ -1,0 +1,21 @@
+name: ElementalCraft
+version: 3.0.0
+main: com.novastellen.elementalcraft.ElementalCraft
+api-version: '1.21.11'
+author: novastellen
+description: 118 Real Elements, 3D Elemental Table, Meditation Station, 12 Locked Custom Forms synthesized by a Server-Side AI Minion, Cinematic VFX, and Infinite Combinations.
+
+commands:
+  chem:
+    description: ElementalCraft command hub.
+    usage: /chem <table|book|recipes|forms|practice|form|qol|vfx|power|obtain|list|give> [args...]
+    permission: elementalcraft.use
+  forms:
+    description: Open the 12 Elemental Forms Menu directly.
+    usage: /forms
+    permission: elementalcraft.use
+
+permissions:
+  elementalcraft.use:
+    description: Allows using ElementalCraft commands.
+    default: true

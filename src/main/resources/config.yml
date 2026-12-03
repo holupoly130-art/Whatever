@@ -1,0 +1,56 @@
+# ElementalCraft Settings (Paper 1.21.11 / Java 21)
+# Players install ElementalCraftPack.zip on their own Minecraft client.
+
+# 12 Strictly Locked Forms Progression per Power (starts at 0/12)
+# Every Form requires both IRL conditioning days AND Practice/Meditation reps to unseal.
+forms:
+  irl-days:
+    1: 0.25
+    2: 0.5
+    3: 1.0
+    4: 1.5
+    5: 2.0
+    6: 3.0
+    7: 4.0
+    8: 5.0
+    9: 6.5
+    10: 8.0
+    11: 10.0
+    12: 14.0
+  practice-reps:
+    1: 10
+    2: 20
+    3: 35
+    4: 55
+    5: 85
+    6: 125
+    7: 180
+    8: 250
+    9: 350
+    10: 500
+    11: 700
+    12: 1000
+  cooldown-seconds:
+    1: 3.0
+    2: 4.0
+    3: 5.0
+    4: 6.0
+    5: 7.0
+    6: 8.5
+    7: 9.5
+    8: 11.0
+    9: 12.0
+    10: 13.5
+    11: 15.0
+    12: 18.0
+
+# Server-Side AI Minion (FormArchitectMinion)
+# Runs automatically on the server to synthesize custom 12-Form movesets, titles,
+# combat styles, and elemental synergy reactions for whatever each player forges.
+# Works 100% offline/free out of the box! Optionally hook up a live LLM endpoint below.
+ai-minion:
+  enabled: true
+  use-external-llm: false
+  endpoint: "https://api.openai.com/v1/chat/completions"
+  model: "gpt-4o-mini"
+  api-key: ""
